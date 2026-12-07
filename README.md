@@ -1,5 +1,8 @@
 # Slimmable NAM Training
-Training code for slimmable NAMs
+
+This repository contains the training code for the [Slimmable NAM paper](https://arxiv.org/abs/2511.07470).
+
+_This repo now exists only for archival purposes; to train slimmable models today, use [`neural-amp-modeler`](https://github.com/sdatkinson/neural-amp-modeler/) with `nam-full`, and play them with [`NeuralAmpModelerCore`](https://github.com/sdatkinson/NeuralAmpModelerCore)._
 
 ## Installation
 This is an [extension](https://github.com/sdatkinson/neural-amp-modeler/pull/441) for [neural-amp-modeler](https://github.com/sdatkinson/neural-amp-modeler).
@@ -25,8 +28,3 @@ inputs/configs/learning.json \
 outputs/clean
 ```
 Note that relative paths are used in the data configurations, so you should run from the directory containing this README.
-
-## Roadmap
-I intend to integrate this (or something essentially similar) to the main repo for slimmable models to be an easy-to-use modeling approach with NAM.
-After that, this extension will be deprecated in favor of that feature.
-The specifics of the architecture configuration are still being explored; feedback is welcome!
