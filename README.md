@@ -1,8 +1,8 @@
 # Slimmable NAM Training
 
-This repository contains the training code for the [Slimmable NAM paper](https://arxiv.org/abs/2511.07470). The paper used a research-only `SlimmableWaveNet` architecture identifier. Official Gateway releases do not support that identifier.
+This repository contains the training code for the [Slimmable NAM paper](https://arxiv.org/abs/2511.07470).
 
-To train a new slimmable model, use the [upstream WaveNet training configuration](https://github.com/sdatkinson/neural-amp-modeler/blob/main/nam_full_configs/models/wavenet_slimmable.json) with `nam-full`. The exported model uses the `WaveNet` architecture and records slimming in its layer configuration. See the [example model in NeuralAmpModelerCore](https://github.com/sdatkinson/NeuralAmpModelerCore/blob/main/example_models/slimmable_wavenet.nam).
+_This repo now exists only for archival purposes; to train slimmable models today, use [`neural-amp-modeler`](https://github.com/sdatkinson/neural-amp-modeler/) with `nam-full`, and play them with [`NeuralAmpModelerCore`](https://github.com/sdatkinson/NeuralAmpModelerCore)._
 
 ## Installation
 This is an [extension](https://github.com/sdatkinson/neural-amp-modeler/pull/441) for [neural-amp-modeler](https://github.com/sdatkinson/neural-amp-modeler).
